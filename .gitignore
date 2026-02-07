@@ -51,6 +51,3 @@ android/app/.cxx/
 # Gradle
 .gradle/
 local.properties
-
-# Keystore
-android/app/debug.keystore
