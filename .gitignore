@@ -31,11 +31,26 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# generated native folders (Expo managed workflow only)
+# /ios
+# /android
+
+# Android build outputs
+android/app/build/
+android/build/
+android/.gradle/
+android/app/.cxx/
+*.apk
+
+# Gradle
+.gradle/
+local.properties
+
+# Keystore
+android/app/debug.keystore
